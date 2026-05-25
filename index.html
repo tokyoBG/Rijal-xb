@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUHAMMAD RIJAL | UNDERGROUND PORTFOLIO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Special+Elite&display=swap');
+
+        body { 
+            background: #0d0d0d; 
+            color: #e0e0e0; 
+            font-family: 'Special Elite', cursive; 
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        /* Efek Vandalisme Visual */
+        .tag-header {
+            font-family: 'Permanent Marker', cursive;
+            color: #ff0055;
+            text-shadow: 2px 2px #000, 4px 4px #ffcc00;
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            border: 2px solid #333;
+            padding: 20px;
+            margin-bottom: 25px;
+            background: #1a1a1a;
+            position: relative;
+        }
+
+        h2 { 
+            color: #ffcc00; 
+            border-bottom: 3px double #ff0055; 
+            display: inline-block;
+            font-family: 'Permanent Marker', cursive;
+        }
+
+        .profile-img { width: 180px; border: 5px solid #fff; filter: grayscale(100%) contrast(120%); }
+
+        .progress-bar { background: #333; height: 20px; margin: 10px 0; border: 1px solid #fff; }
+        .fill { background: #ff0055; height: 100%; width: 0; animation: grow 2s forwards; }
+        @keyframes grow { from { width: 0; } to { width: var(--w); } }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        td, th { border: 1px solid #555; padding: 10px; }
+        th { background: #000; color: #ffcc00; }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HOME -->
+    <header class="section">
+        <h1 class="tag-header">MUHAMMAD RIJAL</h1>
+        <img src="https://via.placeholder.com/150" class="profile-img" alt="Rijal">
+        <p>"STREETS ARE MY PLAYGROUND, NETWORKS ARE MY WEAPON."</p>
+    </header>
+
+    <!-- 2. BIODATA -->
+    <section class="section">
+        <h2>BIODATA</h2>
+        <p><strong>NAMA:</strong> Muhammad Rijal</p>
+        <p><strong>KELAS:</strong> X TKJ B</p>
+        <p><strong>JURUSAN:</strong> Teknik Komputer dan Jaringan</p>
+        <p><strong>HOBI:</strong> Badminton</p>
+        <p><strong>CITA-CITA:</strong> Network Engineer</p>
+    </section>
+
+    <!-- 3. SKILL -->
+    <section class="section">
+        <h2>SKILL</h2>
+        <p>HTML</p>
+        <div class="progress-bar"><div class="fill" style="--w: 90%;"></div></div>
+        <p>DESAIN GRAFIS</p>
+        <div class="progress-bar"><div class="fill" style="--w: 80%;"></div></div>
+        <p>EDITING VIDEO</p>
+        <div class="progress-bar"><div class="fill" style="--w: 70%;"></div></div>
+    </section>
+
+    <!-- 4. PORTOFOLIO -->
+    <section class="section">
+        <h2>PORTOFOLIO / KARYA</h2>
+        <table>
+            <tr><th>NAMA KARYA</th><th>JENIS</th></tr>
+            <tr><td>Website TKJ</td><td>Coding</td></tr>
+            <tr><td>Poster NASA</td><td>Desain</td></tr>
+            <tr><td>Foto Kegiatan</td><td>Dokumentasi</td></tr>
+        </table>
+    </section>
+
+    <!-- 5. KONTAK -->
+    <section class="section">
+        <h2>KONTAK</h2>
+        <p><strong>NAMA:</strong> Muhammad Rijal</p>
+        <p><strong>KELAS:</strong> X TKJ B</p>
+        <p><strong>WHATSAPP:</strong> 0812-XXXX-XXXX</p>
+        <p><em>"STAY CONNECTED OR GET DISCONNECTED."</em></p>
+    </section>
+
+</body>
+</html>
